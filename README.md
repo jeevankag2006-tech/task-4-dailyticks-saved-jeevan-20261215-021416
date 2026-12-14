@@ -7,7 +7,7 @@
 ![React Native](https://img.shields.io/badge/React_Native-0.88.2-20232A?logo=react)
 ![Checks](https://img.shields.io/badge/Original_checker-22%2F22_passed-brightgreen)
 
-**Screen recording:** Pending real Android recording and publication.
+**Screen recording:** [Watch the Android demo](demo/Demo.mp4)
 
 ## Overview
 
