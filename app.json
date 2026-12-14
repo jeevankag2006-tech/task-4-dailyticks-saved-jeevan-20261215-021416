@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Daily Ticks Saved",
+    "slug": "dailyticks-saved-jeevan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.jeevanv.dailytickssaved"
+    },
+    "ios": {
+      "bundleIdentifier": "com.jeevanv.dailytickssaved"
+    }
+  }
+}

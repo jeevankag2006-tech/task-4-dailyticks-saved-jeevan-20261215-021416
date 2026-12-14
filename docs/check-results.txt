@@ -1,0 +1,26 @@
+Checking your app
+
+  PASS  This is an Expo project, with AsyncStorage and the navigation packages installed
+  PASS  The app's files are the kit's, with storage.js and the Settings screen
+  PASS  The habits, streaks and the summary from before still work (done for you)
+  PASS  toSaved writes JSON text with the version and the habits (TODO 1)
+  PASS  fromSaved: nothing saved yet (null) is the first launch (TODO 1)
+  PASS  fromSaved reads back what toSaved wrote (TODO 1)
+  PASS  fromSaved never throws: broken text is "damaged", and the app still opens (TODO 1)
+  PASS  fromSaved turns down another version, or habits that are not a list (TODO 1)
+  PASS  fromSaved keeps only whole habits: an id, a name and a list of days (TODO 1)
+  PASS  loadHabits reads the key with getItem and gives back what fromSaved makes of it (TODO 2)
+  PASS  loadHabits gives back "damaged" when the storage itself fails, instead of an error (TODO 2)
+  PASS  saveHabits saves under the key, and waits until the storage has it (TODO 3)
+  PASS  saveHabits saves an empty list as nothing, so the next launch is a first launch (TODO 3)
+  PASS  HabitsContext uses AsyncStorage, the phone's storage (done for you)
+  PASS  The app keeps ready and status in state, starting as false and 'loading' (TODO 4)
+  PASS  The saved habits are loaded once, when the app starts: useEffect with an empty array (TODO 4)
+  PASS  Every change is saved, but only once the habits are loaded (TODO 5)
+  PASS  While the habits load, the list screen shows a spinner and says so (TODO 6)
+  PASS  On the first launch, the empty list shows the welcome card (TODO 6)
+  PASS  Delete all habits asks first: Alert.alert with a title, a message and two buttons (TODO 7)
+  PASS  Only the Delete button deletes: its onPress awaits clear(), then goes back (TODO 7)
+  PASS  The list has a Settings button in its header, and the stack a Settings screen (TODO 8)
+
+22 of 22 checks passed.

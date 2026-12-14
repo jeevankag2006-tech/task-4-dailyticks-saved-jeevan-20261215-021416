@@ -1,0 +1,37 @@
+# Packages: anyone can install them again with npm install
+node_modules/
+
+# What Expo makes while it runs or builds
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Native folders made by "npx expo prebuild": Expo can make them again from app.json
+/android
+/ios
+
+# Signing keys and secrets: never put these on GitHub
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+.env*.local
+
+# Files your computer adds by itself
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Local credentials and native build outputs
+.env*
+*.jks
+*.keystore
+credentials.json
+*.apk
+*.aab
